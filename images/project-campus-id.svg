@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="idBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040711" />
+      <stop offset="100%" stop-color="#0B132B" />
+    </linearGradient>
+    <linearGradient id="cardAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#idBg)" />
+  <g stroke="#3B82F6" stroke-opacity="0.06">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450" />
+  </g>
+  <!-- ID Card Mockup -->
+  <rect x="190" y="75" width="420" height="260" rx="20" fill="#0C1226" stroke="url(#cardAccent)" stroke-width="2" />
+  <rect x="190" y="75" width="420" height="52" rx="20" fill="#131C38" />
+  <rect x="190" y="108" width="420" height="19" fill="#131C38" />
+  <circle cx="226" cy="101" r="11" fill="#06B6D4" fill-opacity="0.25" stroke="#06B6D4" stroke-width="2" />
+  <rect x="248" y="95" width="150" height="12" rx="6" fill="#E2E8F0" fill-opacity="0.7" />
+  <!-- Avatar Box -->
+  <rect x="220" y="152" width="96" height="114" rx="14" fill="#070B19" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.5" />
+  <circle cx="268" cy="192" r="20" fill="#3B82F6" fill-opacity="0.35" />
+  <path d="M238 248 C238 226 298 226 298 248" fill="#06B6D4" fill-opacity="0.35" />
+  <!-- Student Fields -->
+  <rect x="336" y="160" width="160" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.8" />
+  <rect x="336" y="184" width="120" height="9" rx="4.5" fill="#06B6D4" fill-opacity="0.65" />
+  <rect x="336" y="210" width="140" height="8" rx="4" fill="#94A3B8" fill-opacity="0.35" />
+  <rect x="336" y="230" width="110" height="8" rx="4" fill="#94A3B8" fill-opacity="0.35" />
+  <rect x="336" y="250" width="95" height="8" rx="4" fill="#8B5CF6" fill-opacity="0.45" />
+  <!-- QR Code Placeholder -->
+  <rect x="520" y="242" width="62" height="62" rx="10" fill="#070B19" stroke="#06B6D4" stroke-opacity="0.6" stroke-width="1.5" />
+  <g fill="#06B6D4" fill-opacity="0.85">
+    <rect x="530" y="252" width="14" height="14" rx="2" />
+    <rect x="558" y="252" width="14" height="14" rx="2" />
+    <rect x="530" y="280" width="14" height="14" rx="2" />
+    <rect x="552" y="274" width="8" height="8" rx="1" />
+    <rect x="564" y="286" width="8" height="8" rx="1" />
+  </g>
+</svg>
