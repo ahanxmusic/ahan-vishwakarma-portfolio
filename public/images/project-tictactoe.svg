@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="tttBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040711" />
+      <stop offset="100%" stop-color="#0C1226" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#tttBg)" />
+  <!-- Board Container -->
+  <rect x="245" y="45" width="310" height="310" rx="24" fill="#070B19" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="2" />
+  <!-- Grid Cells -->
+  <g fill="#0C1226" stroke="#FFFFFF" stroke-opacity="0.08">
+    <rect x="267" y="67" width="80" height="80" rx="14" />
+    <rect x="360" y="67" width="80" height="80" rx="14" />
+    <rect x="453" y="67" width="80" height="80" rx="14" />
+    <rect x="267" y="160" width="80" height="80" rx="14" />
+    <rect x="360" y="160" width="80" height="80" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.55" />
+    <rect x="453" y="160" width="80" height="80" rx="14" />
+    <rect x="267" y="253" width="80" height="80" rx="14" />
+    <rect x="360" y="253" width="80" height="80" rx="14" />
+    <rect x="453" y="253" width="80" height="80" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.55" />
+  </g>
+  <!-- Winning X Diagonal Highlights -->
+  <rect x="267" y="67" width="80" height="80" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.55" />
+  <!-- X Marks -->
+  <g stroke="#10B981" stroke-width="7" stroke-linecap="round">
+    <line x1="289" y1="89" x2="325" y2="125" /><line x1="325" y1="89" x2="289" y2="125" />
+    <line x1="382" y1="182" x2="418" y2="218" /><line x1="418" y1="182" x2="382" y2="218" />
+    <line x1="475" y1="275" x2="511" y2="311" /><line x1="511" y1="275" x2="475" y2="311" />
+  </g>
+  <!-- O Marks -->
+  <circle cx="493" cy="107" r="20" stroke="#8B5CF6" stroke-width="7" />
+  <circle cx="307" cy="293" r="20" stroke="#8B5CF6" stroke-width="7" />
+</svg>

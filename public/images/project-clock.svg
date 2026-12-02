@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="clockBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040711" />
+      <stop offset="100%" stop-color="#0B132B" />
+    </linearGradient>
+    <radialGradient id="dialGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#040711" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="dialRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#clockBg)" />
+  <circle cx="400" cy="225" r="220" fill="url(#dialGlow)" />
+  <g stroke="#3B82F6" stroke-opacity="0.07">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450" />
+  </g>
+  <!-- Outer Analog Clock Face -->
+  <circle cx="400" cy="225" r="146" fill="#0C1226" stroke="url(#dialRing)" stroke-width="4" />
+  <circle cx="400" cy="225" r="134" fill="#070B19" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+  <!-- Cardinal Numbers -->
+  <text x="400" y="122" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="24" font-weight="700">12</text>
+  <text x="508" y="233" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="24" font-weight="700">3</text>
+  <text x="400" y="344" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="24" font-weight="700">6</text>
+  <text x="292" y="233" text-anchor="middle" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="24" font-weight="700">9</text>
+  <!-- Clock Hands -->
+  <line x1="400" y1="225" x2="452" y2="180" stroke="#E2E8F0" stroke-width="7" stroke-linecap="round" />
+  <line x1="400" y1="225" x2="400" y2="128" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" />
+  <line x1="400" y1="225" x2="320" y2="275" stroke="#06B6D4" stroke-width="3" stroke-linecap="round" />
+  <circle cx="400" cy="225" r="10" fill="#06B6D4" stroke="#040711" stroke-width="3" />
+</svg>
